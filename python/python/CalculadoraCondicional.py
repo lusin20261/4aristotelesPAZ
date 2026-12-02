@@ -29,11 +29,25 @@ while True:
         print("El resultado de la resta es:",num1-num2)
 
     elif opcion == "3":
+        num1 =input("Ingresa el primer numero")
+        num1 =int(num1)
+        num2 =input("Ingrese el segundo numero")
+        num2 =int(num2)
+
+    elif opcion == "4":
+        num1 =input("Ingresa el primer numero")
+        num1 =int(num1)
+        num2 =input("Ingresa wel segundo numero")
+        num2 =int(num2) 
+
+    elif opcion == "5":
         print("!Gracias por usar la calculadora!")
         break
 
+
+
     else:
-        print("Opcion incorrecta. Intenta nuevamente.")
+        print("Opcion incorrecta. Intenta nuevamente") 
 
 
 
